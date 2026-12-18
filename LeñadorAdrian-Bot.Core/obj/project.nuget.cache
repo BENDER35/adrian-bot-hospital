@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "hseHf4EkI3w=",
+  "success": true,
+  "projectFilePath": "/home/bender/Descargas/leñador-adrianbot-hospital-appointment-manager-mode/LeñadorAdrian-Bot.Core/LeñadorAdrian-Bot.Core.csproj",
+  "expectedPackageFiles": [
+    "/home/bender/.nuget/packages/microsoft.netcore.app.runtime.osx-x64/10.0.16/microsoft.netcore.app.runtime.osx-x64.10.0.16.nupkg.sha512",
+    "/home/bender/.nuget/packages/microsoft.aspnetcore.app.runtime.osx-x64/10.0.16/microsoft.aspnetcore.app.runtime.osx-x64.10.0.16.nupkg.sha512",
+    "/home/bender/.nuget/packages/microsoft.netcore.app.host.osx-x64/10.0.16/microsoft.netcore.app.host.osx-x64.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}
