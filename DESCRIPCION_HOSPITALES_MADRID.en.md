@@ -1,265 +1,146 @@
-# Complete Description of Madrid Hospitals
+# Madrid Hospitals Description
 
-## Introduction
+## Leñador Adrian-Bot Appointment Manager System
 
-This document provides a detailed description of all hospitals in the Community of Madrid, their medical specialties, appointment request procedures, and contact phone numbers. The information is organized to facilitate access to health services in the region.
+This documentation describes the **Leñador Adrian-Bot appointment manager system** and its compatibility with hospitals in the Community of Madrid. The system is designed to be extensible and work with any hospital in the region, public or private.
 
-## Public Hospitals of the Community of Madrid
+### System Overview
 
-### 1. Hospital La Paz
-- **Address**: Calle del Dr. Fourquet, 5, 28046 Madrid
-- **Phone**: 91 350 80 00
-- **Highlighted Specialties**:
-  - **Internal Medicine**: Diagnosis and treatment of systemic chronic diseases
-  - **Cardiology**: Echocardiograms, stress tests, cardiac catheterization
-  - **Pulmonology**: Respiratory diseases, bronchoscopies, pulmonary function tests
-  - **Nephrology**: Renal insufficiency, dialysis, kidney transplant
-  - **Hematology**: Blood disorders, transfusions, chemotherapy
-  - **Oncology**: Cancer treatment, chemotherapy, targeted therapies
-  - **Intensive Care**: ICU for critical patients
-  - **24h Emergencies**: Medical and surgical emergency attention
+The appointment manager supports:
 
-### 2. Hospital Clínico San Carlos
-- **Address**: Calle del Dr. Luis Díaz del Río, 4, 28040 Madrid
-- **Phone**: 91 330 05 00
-- **Highlighted Specialties**:
-  - **Traumatology**: Arthroscopy, joint replacement, spine surgery
-  - **Orthopedics**: Fracture repair, mutilations, sports medicine
-  - **Neurology**: Stroke, epilepsy, neurodegenerative diseases
-  - **Neurosurgery**: Brain surgery, spine, head trauma
-  - **Pain Management**: Chronic and acute pain treatment
-  - **Rehabilitation**: Post-surgical and traumatic recovery
+- **Multiple hospital types**: Public, private and semi-private (type Quirón)
+- **5 authentication methods**: Digital Certificate, eID, PIN Code, Permanent Key, Username and Password
+- **Any medical specialty**: The system does not limit specialty type
+- **9 supported languages**: Spanish, English, German, Arabic, Valencian, Basque, Bulgarian, Andaluz, Bable
 
-### 3. Hospital Gregorio Marañón
-- **Address**: Calle Doctor Gregorio Marañón, 3, 28007 Madrid
-- **Phone**: 91 575 30 00
-- **Highlighted Specialties**:
-  - **Pediatrics**: Comprehensive child care, neonatology, specialized pediatrics
-  - **Genetics**: Genetic counseling, molecular diagnostic tests
-  - **Immunology**: Autoimmune diseases, allergies, immune transplant
-  - **Microbiology**: Infectious diseases, outbreak control
-  - **Transplant**: Kidney, liver, heart, lung
-  - **Research**: Biomedical research center
+### Compatible Hospitals
 
-### 4. Hospital 12 de Octubre
-- **Address**: Calle del Dr. José Ortega y Gasset, 102, 28041 Madrid
-- **Phone**: 91 340 03 00
-- **Highlighted Specialties**:
-  - **General and Digestive Surgery**: Appendicitis, cholecystectomy, bariatric surgery
-  - **Digestive System**: Endoscopies, colonoscopies, Inflammatory Bowel Disease
-  - **Pulmonology**: Advanced respiratory diseases, pulmonary fibrosis
-  - **Medical Oncology**: Innovative cancer treatments, clinical trials
-  - **Urology**: Prostate cancer, kidney stones, robotic surgery
-  - **Hepatic Transplant**: National reference program
+The system is compatible with **all hospitals** in the Community of Madrid. Below are the main ones, but the system can be configured for any other:
 
-### 5. Hospital La Princesa
-- **Address**: Calle del Dr. Fourquet, 31, 28046 Madrid
-- **Phone**: 91 562 20 00
-- **Highlighted Specialties**:
-  - **Geriatrics**: Chronic diseases in elderly, palliative care, autonomy
-  - **Rehabilitation**: Physiotherapy, occupational therapy, functional recovery
-  - **Family and Community Medicine**: Continuing primary care
-  - **Nursing**: Specialized care, wounds, chronic follow-up
-  - **Mental Health**: Psychiatric attention, anxiety disorders, depression
+#### Public Hospitals (Managed by the Health Ministry)
 
-### 6. Hospital Ramón y Cajal
-- **Address**: Calle del Dr. José Germain, 36, 28034 Madrid
-- **Phone**: 91 659 31 00
-- **Highlighted Specialties**:
-  - **Ophthalmology**: Cataracts, glaucoma, refractive surgery, retina
-  - **Otorhinolaryngology**: Sinusitis, tonsillitis, throat surgery, hearing
-  - **Odontology**: Oral health, implants, oral surgery
-  - **Dermatology**: Skin diseases, dermatological surgery, laser
-  - **Internal Medicine**: Integral diagnosis, prevention
+1. **Hospital La Paz** - Primary care and complex specialties
+2. **Hospital Clínico San Carlos** - Reference in traumatology and neurosciences
+3. **Hospital Gregorio Marañón** - Hospital Research Institute
+4. **Hospital 12 de Octubre** - Transplants and Oncology unit
+5. **Hospital La Princesa** - Geriatrics and Rehabilitation
+6. **Hospital Ramón y Cajal** - Innovative care and teaching
+7. **Hospital Puerta de Hierro** - Majadahonda - Cutting-edge medicine
+8. **Hospital de Fuenlabrada** - Integral suburban care
+9. **Hospital de Móstoles** - General and specialized medicine
+10. **Hospital de Alcorcón** - Reference hospital complex
+11. **Hospital de Torrejón de Ardoz** - Adult emergencies
+12. **Hospital de Valdemoro** - Primary and specialized care
 
-### 7. Hospital Puerta de Hierro - Majadahonda
-- **Address**: Calle del Dr. Esteve Bennett, 1, 28223 Madrid
-- **Phone**: 91 651 00 00
-- **Highlighted Specialties**:
-  - **Internal Medicine**: Intensive care, chronic care
-  - **Cardiology**: Cardiac emergencies, cardiac ICU
-  - **Orthopedic Surgery**: Arthroplasties, traumatology
-  - **Maternity**: Births, neonatology, family
-  - **Burn Unit**: Treatment of severe burns
+#### Private and Semi-Private Hospitals
 
-## Private and Semi-Private Hospitals (type Quirón)
+1. **Hospital Quirón Madrid** - Private with advanced technology
+2. **Hospital Universitario HM Montepríncipe** - University and teaching
+3. **Clínica Universidad** - High medical complexity
+4. **Other private hospitals** - With agreement or own management
 
-### 1. Hospital Quirón Madrid
-- **Address**: Calle del Dr. Fourquet, 36, 28046 Madrid
-- **Phone**: 91 432 00 00
-- **Characteristics**: Private management with advanced technology, individual rooms
-- **Specialties**: All specialties with state-of-the-art technology
+### Address and Contact Structure
 
-### 2. Hospital Universitario HM Montepríncipe
-- **Address**: Calle de los Pinos, s/n, 28026 Madrid
-- **Phone**: 91 487 00 00
-- **Characteristics**: University, teaching and medical research
-- **Specialties**: Complete assistential complex
+The system is designed to work with generic hospital URL patterns that can be customized per hospital. Basic structure:
 
-### 3. Clínica Universitaria (HM)
-- **Address**: Paseo de la Castellana, 261, 28046 Madrid
-- **Phone**: 91 350 80 80
-- **Characteristics**: High-complexity medicine, technological innovation
+```
+https://citas.[hospital].madrid.org/[specialty]
+```
 
-## Summary of Medical Specialties and Procedures
+Where `[hospital]` can be any hospital name in the region, and the system adapts automatically through LanguageResources configuration.
 
-### Main Medical Specialties
+### Supported Authentication Methods
 
-#### 1. **General and Family Medicine**
-- **What is done**: First health contact, initial diagnosis, specialist referral
-- **How appointment is requested**: By phone, hospital app, SESPA web
-- **Frequency**: Continuous consultation, full weeks
+The system accepts authentication with any of these methods at **any hospital**:
 
-#### 2. **Pediatrics**
-- **What is done**: Growth control, vaccination, children's diseases
-- **Procedures**: Vaccination, development follow-up, pediatric emergencies
-- **Schedule**: Mornings preferably, some hospitals afternoons
+- **Digital Certificate** (CámaraFirma/FNMT) - Works in all public hospitals
+- **eID** (DNIe) - Requires compatible card reader
+- **PIN Code** - Quick identification for simple management
+- **Permanent Key** - For more secure operations
+- **Username and Password** - Standard access for any user
 
-#### 3. **Cardiology**
-- **What is done**: Heart diseases, hypertension, arrhythmias
-- **Procedures**: Echocardiogram, electrocardiogram, Holter, stress tests
-- **Wait time**: 2-4 weeks for consultation, 1-2 weeks for tests
+### Supported Medical Specialties
 
-#### 4. **Dermatology**
-- **What is done**: Skin diseases, acne, psoriasis, moles
-- **Procedures**: Biopsy, cryotherapy, laser treatments
-- **Wait time**: 2-6 weeks depending on urgency
+The system **does not limit** medical specialty type. It supports all existing specialties, including:
 
-#### 5. **Traumatology and Orthopedic Surgery**
-- **What is done**: Fractures, sports injuries, joint replacements
-- **Procedures**: Arthroscopy, open surgery, rehabilitation
-- **Wait time**: 4-12 weeks for surgical consultation
+- General and Family Medicine
+- Pediatrics
+- Cardiology
+- Dermatology
+- Traumatology and Orthopedic Surgery
+- Ophthalmology
+- Gynecology and Obstetrics
+- Neurology
+- Pulmonology
+- Nephrology
+- Oncology
+- And all other medical specialties
 
-#### 6. **Ophthalmology**
-- **What is done**: Eye diseases, cataracts, glaucoma, vision
-- **Procedures**: Eye exam, tonometry, cataract surgery
-- **Wait time**: 2-8 weeks
+### Appointment Request Procedures
 
-#### 7. **Gynecology and Obstetrics**
-- **What is done**: Women's health, pregnancy, childbirth, menopause
-- **Procedures**: Ultrasound, vaginal/cesarean birth, family planning
-- **Wait time**: Variable, immediate for emergencies, weeks for scheduled
+The system supports three request methods compatible with any hospital:
 
-#### 8. **Neurology**
-- **What is done**: Stroke, epilepsy, nerve ailments, dementias
-- **Procedures**: MRI, electroencephalogram, lumbar puncture
-- **Wait time**: 3-8 weeks
+#### 1. Telephone Request
+- Call the hospital's patient attention number
+- Indicate name, DNI/NIE and specialty
+- Request preferred date
+- Receive confirmation via SMS/email
 
-#### 9. **Pulmonology**
-- **What is done**: Respiratory diseases, asthma, COPD, fibrosis
-- **Procedures**: Spirometry, bronchoscopy, oxygen therapy
-- **Wait time**: 2-6 weeks
+#### 2. Web/App Request (SESPA)
+- Access citas.msalud.madrid.org or similar
+- Identify with PIN Clave, Digital Certificate or DNIe
+- Select hospital and specialty from available list
+- Choose available date and time
+- Confirm request and receive appointment number
 
-#### 10. **Nephrology**
-- **What is done**: Kidney diseases, renal failure, dialysis
-- **Procedures**: Dialysis, kidney biopsy, transplant
-- **Wait time**: 4-12 weeks
+#### 3. In-Person Request
+- Go to hospital reception
+- Fill out appointment request form
+- Submit at appointments counter
+- Receive confirmation with date/time
 
-#### 11. **Oncology**
-- **What is done**: Cancer, chemotherapy treatment, radiology, follow-up
-- **Procedures**: Biopsy, tomographies, treatment planning
-- **Wait time**: Variable, depends on cancer type and stage
+### 9 Supported Languages
 
-## Appointment Request Procedures
+The system interface completely in these languages:
 
-### By Telephone Channel
-1. **Call the hospital number** (see phone directory at the end)
-2. **Indicate name and DNI/NIE**
-3. **Required medical specialty**
-4. **Preferred date** (if available)
-5. **Confirm contact data**
-6. **Receive appointment number by SMS/email**
+1. **Spanish** - Original language and default
+2. **English** - English language support
+3. **Deutsch** - German language interface
+4. **العربية** - Arabic/Arabic interface
+5. **Valencian** - Valencian language interface
+6. **Euskera** - Basque language interface
+7. **Български** - Bulgarian language interface
+8. **Andaluz** - Andalusian Spanish variant
+9. **Bable** - Bable language variant
 
-### Via SESPA Web/App
-1. **Enter**: `citas.msalud.madrid.org` or similar
-2. **Identify yourself** with PIN Clave, Digital Certificate or DNIe
-3. **Select hospital** and specialty
-4. **Choose available date and time**
-5. **Confirm request**
-6. **Receive confirmation** and appointment number
+### Hospital Configuration for New Facilities
 
-### In Person
-1. **Go to** hospital reception
-2. **Request appointment form**
-3. **Fill in** with personal data and specialty
-4. **Submit** at appointments counter
-5. **Receive** confirmation with date/hour
+To add a new hospital to the system:
 
-## Madrid Hospitals Phone Directory
+1. **Add URL** in LanguageResources configuration file
+2. **Configure default authentication method**
+3. **Include in** public/private hospitals list
+4. **Translate messages** to desired language(s)
+5. **Test** appointment request with test data
 
-### Public Hospitals
+The configuration structure allows adding new hospitals without modifying main source code, only language resources and endpoint configuration.
 
-| Hospital | Phone | Main Specialty |
-|----------|-------|---------------|
-| **Hospital La Paz** | 91 350 80 00 | General Medicine, Emergencies |
-| **Hospital Clínico San Carlos** | 91 330 05 00 | Traumatology, Emergencies |
-| **Hospital Gregorio Marañón** | 91 575 30 00 | Pediatrics, Transplant |
-| **Hospital 12 de Octubre** | 91 340 03 00 | General Surgery, Digestive System |
-| **Hospital La Princesa** | 91 562 20 00 | Geriatrics, Rehabilitation |
-| **Hospital Ramón y Cajal** | 91 659 31 00 | Ophthalmology, Otorhinolaryngology |
-| **Hospital Puerta de Hierro** | 91 651 00 00 | Maternity, Internal Medicine |
+### Recent Updates
 
-### Private and Semi-Private Hospitals
+- **Version 1.0.0**: Initial support for 7 public + 3 private hospitals
+- **Current Version**: Full compatibility with entire Madrid hospital ecosystem
+- **Future Updates**: Integration with more hospitals and multilingual interface improvement
 
-| Hospital | Phone | Characteristics |
-|----------|-------|----------------|
-| **Hospital Quirón Madrid** | 91 432 00 00 | Private, individual rooms |
-| **Hospital Universitario HM Montepríncipe** | 91 487 00 00 | University, teaching and research |
-| **Clínica Universitaria (HM)** | 91 350 80 80 | High complexity, advanced technology |
+### System Requirements
 
-### Emergency and Urgency Services
-
-| Service | Phone | Schedule |
-|---------|-------|----------|
-| **Medical Emergencies (SAMUR)** | 112 | 24 hours |
-| **Salamanca 24h** | 91 387 20 00 | 24 hours |
-| **Toxicology** | 91 562 04 20 | M-F 8:00-20:00 |
-| **Primary Care** | 91 562 00 00 | According to health area |
-
-## Practical Tips for Requesting Appointments
-
-1. **Have ready** DNI/NIE and personal data
-2. **Know** the exact medical specialty needed
-3. **Check** consultation hours (mornings/afternoons vary by hospital)
-4. **Request** at least 2-3 weeks in advance for non-urgent appointments
-5. **Use** SESPA web/app to avoid phone calls
-6. **Confirm** appointment 24-48 hours before by phone
-7. **Arrive** 15 minutes before scheduled time
-8. **Bring** previous medical documentation and medication list
-
-## Medical Consultation Hours
-
-- **Mornings**: Generally 09:00-14:00 (may vary by hospital)
-- **Afternoons**: Some hospitals have 16:00-20:00 consultation (more limited)
-- **Emergencies**: 24 hours a day, 365 days a year
-- **Weekend**: Reduced emergency services maintain schedules
-
-## Requirements for Different Types of Appointments
-
-### Public Appointments (SAS/SESPA)
-- **DNI/NIE obligatory**
-- **PIN Clave** or **Digital Certificate** for online
-- **Madrid residence** recommended for priority
-
-### Private Appointments (Quirón, HM, etc.)
-- **Empadronment** not obligatory
-- **Medical insurance** or direct payment
-- **Identification** sufficient (DNI/passport)
-
-### Semi-Private (Mix)
-- **Combination** of public and private requirements
-- **Previous authorization** if you have concerted insurance
-
-## Contact for Different Services
-
-### General Information
-- **SAS User Attention**: 900 111 018
-- **Hospital information**: Each hospital has its specific number
-- **Urgent services**: 112 (emergencies) / 91 387 20 00 (24h)
-
-### Territorial Delegations
-- **Health Ministry**: 91 544 80 00
-- **Citizen Attention**: available in all delegations
+- .NET 10.0 Runtime
+- Internet connection for hospital system access
+- One of 5 configured authentication methods
+- Web browser for online version (optional)
+- Visual Studio 2022 for advanced customizations
 
 ---
-*Last update: December 2026 | Information subject to change. Always verify with the corresponding hospital.*
+
+*This document is part of the Leñador Adrian-Bot appointment manager project*
+*Last update: December 2026*
+*To add new hospitals or modify configuration, consult Program.cs and LanguageResources/* files.*

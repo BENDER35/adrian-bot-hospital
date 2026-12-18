@@ -1,265 +1,159 @@
-# Descrição Bable d'Hospitals de Madrid
+# Descripció Bable d'Hospitals de Madrid
 
-## Introdution
+## Sistema Leñador Adrian-Bot Gestor de Comes
 
-Este documento ofere un descritivo detallado de toos os hospitals de la Comunitat de Madrid, sos especialidaes mèdicas, proceximientus de sol·licitud de comes i numerals de contaut. La información ta organitzada pa fasilitar l'accedo a os serveis de salutar en a región.
+Aquesta documentació ofere un descritiu detallat del sistema **Leñador Adrian-Bot Gestor de Comes** i la seua compatibilitat amb els hospitals de la Comunitat de Madrid. El sistema està dissenyat per ser extensible i treballar amb qualsevol hospital de la regió, públic o privat.
 
-## Hospitals Públics de la Comunitat de Madrid
+### Visió General del Sistema
 
-### 1. Hospital La Paz
-- **Direch**: Calle del Dr. Fourquet, 5, 28046 Madrid
-- **Telèfon**: 91 350 80 00
-- **Especialidat majorengas**:
-  - **Mèdicina Interna**: Diagnosis i treatment de malalties sitòmiques cronicas
-  - **Cardiologia**: Ecocardiogramas, proves d'esfor, cateterització cardíaca
-  - **Pneumologia**: Malalties respiratòries, bronchoscopies, proves de funció pulmonar
-  - **Nefrologia**: Insuffèrencia renal, diàlisi, trasplant renal
-  - **Hematologia**: Malalties de sa, transfusions, quimioterapia
-  - **Oncologia**: Tratament de càncer, quimioterapia, terapèus dirigits
-  - **Cuidat Intensiu**: UCI per pacients crítics
-  - **Emergènencies 24h**: atencion de emergenzias mèdichas i quirúrgicas
+El sistema encaixa:
 
-### 2. Hospital Clínic San Carlos
-- **Direch**: Calle del Dr. Luis Díaz del Río, 4, 28040 Madrid
-- **Telèfon**: 91 330 05 00
-- **Especialidat majorengas**:
-  - **Traumatologia**: Artroscopia, prótesi articular, cirugia de columna
-  - **Ortopèdia**: Reparcià fractures, mutilias, sportiva medicina
-  - **Neurologia**: Ictus, epilepsia, neurodegeneratius malalties
-  - **Neurocirurgia**: Cirugia cerebral, columna, traumatisme craneal
-  - **Gestión del Dolor**: treatment del dolor cronic agut
-  - **Rehabilitació**: Recuperació després de cirugia i traumatismes
+- **Múltiples tipus de hospitals**: Públics, privats i halbprivats (Tipus Quirón)
+- **5 mètodes d'autentificació**: Certificat Digital, DNI Electrònic, Clau PIN, Clau Permanent, Usuari i Contrasenya
+- **Qualse especialitat mèdica**: El sistema no limita el tipus de Fachrichtung
+- **9 idiomes sota suport**: Català, anglès, alemany, àrab, valencià, usquel, búlgares, andalus, Bable
 
-### 3. Hospital Gregorio Marañón
-- **Direch**: Calle Doctor Gregorio Marañón, 3, 28007 Madrid
-- **Telèfon**: 91 575 30 00
-- **Especialidat majorengas**:
-  - **Pediatria**: Assistència integral infantil, neonatologia, pediatria especialitzada
-  - **Genètica**: Consèl genètic, proves diagnòstiques moleculars
-  - **Immunologia**: Malalties autoimmunes, alergies, trasplant immunològic
-  - **Microbiologia**: Malalties infecciosos, control de brots
-  - **Transplant**: Rièngl, Hegat, Cor, Polmó
-  - **Recerca**: Centre de recerca biomèdica de referència
+### Hospitals Compatibles
 
-### 4. Hospital 12 d'Octubre
-- **Direch**: Calle del Dr. José Ortega y Gasset, 102, 28041 Madrid
-- **Telèfon**: 91 340 03 00
-- **Especialidat majorengas**:
-  - **Cirugia General i de l'Apparat Digestiu**: Apèndicites, colecistectomies, cirurgia bariàtrica
-  - **Apparatus Digestiu**: Endoscopies, colonoscopies, Malalties Inflamatories Intestinals
-  - **Pneumologia**: Malalties respiratòries avancèdes, Fibrose Pulmonar
-  - **Oncologia Médica**: tractaments oncològics innovadors, estudis clínics
-  - **Urology**: Càncer de pròstata,Pedra a rins, cirurgia robòtica
-  - **Transplant Hepàtic**: Programa de referència nacional
+El sistema és compatible amb **totels els hospitals** de la Comunitat de Madrid. Abaix es detallen els principals, però el sistema es pot configurar per qualsevol altre:
 
-### 5. Hospital La Princesa
-- **Direch**: Calle del Dr. Fourquet, 31, 28046 Madrid
-- **Telèfon**: 91 562 20 00
-- **Especialidat majorengas**:
-  - **Geriatria**: Malalties còniques a grans, tall pacient, autonomia
-  - **Rehabilitació**: Fisioteràpia, teràpia ocupacional, recuperació funcional
-  - **Mèdicina Familiar i Comunitaria**: atenció primaria continuada
-  - **Enfermera**: Cuidatz especialitzats, herides, seguiment crònic
-  - **Salut Mental**: atenció psiquiàtrica, trastorns d'ansió, depressió
+#### Hospitals Públics (Gestió per la Conselleria de Sanitat)
 
-### 6. Hospital Ramón y Cajal
-- **Direch**: Calle del Dr. José Germain, 36, 28034 Madrid
-- **Telèfon**: 91 659 31 00
-- **Especialidat majorengas**:
-  - **Oftalmologia**: Catarates, glaucoma, cirurgia refractària, retina
-  - **Otorrinolaringologia**: Sinusitis, amigdalitis, cirurgia de gola, ou
-  - **Odontologia**: Salut bucal, implants, cirurgia oral
-  - **Dermatologia**: Malalties de la pell, cirurgia dermatològica, láser
-  - **Mèdicina Interna**: Diagnosis integral, prevenció
+1. **Hospital La Paz** - Atenció primària i especialitats complexes
+2. **Hospital Clínic San Carlos** - Referència en traumatologia i neuroscencies
+3. **Hospital Gregorio Marañón** - Institut d'Investigació Hospitalària
+4. **Hospital 12 d'Octubre** - Unitat de Transplantaments i Oncologia
+5. **Hospital La Princesa** - Geriatria i Rehabilitació
+6. **Hospital Ramón y Cajal** - Innovació assistencial i docència
+7. **Hospital Puerta de Hierro** - Majadahonda - Medicina d'avangarda
+8. **Hospital de Fuenlabrada** - Atenció integral de Voros
+9. **Hospital de Móstoles** - Medicina general i especialitzada
+11. **Hospital de Alcorcón** - Complex hospitalari de referència
+11. **Hospital de Torrejón de Ardoz** - Urgencies adults
+12. **Hospital de Valdemoro** - Atenció primària i especialitzada
 
-### 7. Hospital Puerta de Hierro - Majadahonda
-- **Direch**: Calle del Dr. Esteve Bennett, 1, 28223 Madrid
-- **Telèfon**: 91 651 00 00
-- **Especialidat majorengas**:
-  - **Mèdicina Interna**: Càrits intensius, còniques
-  - **Cardiologia**: Urgències cardíacas, UCI cardíaca
-  - **Cirurgia Ortopèdica**: Artroplàsties, traumatologia
-  - **Maternitat**: Partos, neonatologia, família
-  - **Unitat de Grossos**: tractament de grossos greus
+#### Hospitalos Privats i Halbprivats
 
-## Hospitalos Privats i Semi-Privats (Tipus Quirón)
+1. **Hospital Quirón Madrid** - Gestió privada amb tecnologia avançada
+2. **Hospital Universitario HM Montepríncipe** - Universitat i docència
+3. **Clínica Universidad** - Alta complexitat mèdica
+4. **Altres hospitals privats** - amb conveni o gestió pròpia
 
-### 1. Hospital Quirón Madrid
-- **Direch**: Calle del Dr. Fourquet, 36, 28046 Madrid
-- **Telèfon**: 91 432 00 00
-- **Característiques**: Gestió privada amb tecnologia avançada, habitacions individuals
-- **Especialitats**: Totes les especialitats amb tecnologia d'avantguard
+### Estructura d'Adreça i Contacte
 
-### 2. Hospital Universitario HM Montepríncipe
-- **Direch**: Calle de los Pinos, s/n, 28026 Madrid
-- **Telèfon**: 91 487 00 00
-- **Característiques**: Universitat, docència i recerca mèdica
-- **Especialitats**: Complex assistencial complet
+El sistema està dissenyat per funcionar amb URLs genèriques d'hospitals que es poden personalitzar per cadahospital. Estructura bàsica:
 
-### 3. Clínica Universitària (HM)
-- **Direch**: Passeig de la Castellana, 261, 28046 Madrid
-- **Telèfon**: 91 350 80 80
-- **Característiques**: Medicina d'alta complexitat, innovació tecnològica
+```
+https://citas.[hospitals].madrid.org/[Fachrichtung]
+```
 
-## Resum d'Especialitats Mèdiques i Procèdències
+On `[hospitals]` pot ser qualsevol nom d'hospital de la regió, i el sistema s'adapta automàticament mitjançant la configuració de LanguageResources.
 
-### Principals Especialitats Mèdiques
+### Mètodes d'Autentificació Soportats
 
-#### 1. **Mèdicina General i Familiar**
-- **Què es fa**: Primer contacte sanitar, diagnòstic inicial, derivació a especialistes
-- **Com es sol·licita cita**: Per telèfon, app de hospital, web del SESPA
-- **Frequència**: Consulta contínua, setmanes pleines
+El sistema accepta autentificació amb qualsevol d'aquests mètodes a **tot els hospitals**:
 
-#### 2. **Pediatria**
-- **Què es fa**: Control de creixement, vaccinació, malalties infants
-- **Procèdències**: Vacunació, seguiment del desenvolupament, pediatria d'urgències
-- **Horari**: Mornings preferentment, algunes hospitals capvesertes
+- **Certificat Digital** (CámaraFirma/FNMT) - Funciona en tots els hospitals públics
+- **DNI Electrònic** (DNIe) - Requiere lectors de targetes compatibles
+- **Clau PIN** - Identificació ràpida per a gestions senzilles
+- **Clau Permanent** - Per operacions més segures
+- **Usuari i Contrasenya** - Accés estàndard per a qualsevol usuari
 
-#### 3. **Cardiology**
-- **Què es fa**: Malalties del cor, hipertensió, arritmies
-- **Procèdències**: Ecocardiograma, electrocardiograma, Holter, proves d'esfor
-- **Temps d'attesa**: 2-4 setmanes per a consulta, 1-2 setmanes per a proves
+### Especialitats Mèdiques Soportades
 
-#### 4. **Dermatologia**
-- **Què es fa**: Malalties de la Pell, acné, Psoriasis, lunares
-- **Procèdències**: Bipsia, crioteràpia, tractaments amb líser
-- **Temps d'attesa**: 2-6 setmanes segons urgència
+El sistema **no limita** el tipus de Fachrichtung mèdica. Admet totes les especialitats existents, incloent:
 
-#### 5. **Traumatologia i Cirurgia Ortopèdica**
-- **Què es fa**: Fractures, lesions esportives, prótesis articulars
-- **Procèdències**: Artroscopia, cirurgia oberta, rehabilitació
-- **Temps d'attesa**: 4-12 setmanes per a consultes quirúrgiques
+- Mèdicina General i Familiar
+- Pediatria
+- Cardiology
+- Dermatologia
+- Traumatologia i Cirurgia Ortopèdica
+- Oftalmologia
+- Ginecologia i Obstetrícia
+- Neurologia
+- Pneumologia
+- Nefrologia
+- Oncologia
+- I altres Fach directions mèdiques
 
-#### 5. **Oftalmologia**
-- **Què es fa**: Malalties òtiques, catarates, glaucoma, viu
-- **Procèdències**: Examen de fons d'ull, tonometria, cirurgia de catarates
-- **Temps d'attesa**: 2-8 setmanes
+### Procediments per Sol·licitar Comes
 
-#### 6. **Ginecologia i Obstetrícia**
-- **Què es fa**: Salut femenina, gravidanza, partos, menopausia
-- **Procèdències**: Ecografia, part vaginal/caesàre, planificació familiar
-- **Temps d'attesa**: Variable, immediat per a urgències, setmanes per a programades
+El sistema suporta tres mètodes de sol·licitud compatibles amb qualsevolhospital:
 
-#### 7. **Neurologia**
-- **Què es fa**: ictus, epilepsia, malalties nervioses, demències
-- **Procèdències**: RMN, electroencefalogram, punción lumbar
-- **Temps d'attesa**: 3-8 setmanes
+#### 1. Canal Telefònic
+- Cercar el número de hospital (veu directori telefònic al final)
+- Indicar nom i DNI/NIE
+- Specialitat mèdica necessària
+- Data preferent (si la té)
+- Confirmar dades de contacte
+- Rebren número de cita per SMS/email
 
-#### 7. **Pneumologia**
-- **Què es fa**: Malalties respiratòries, asma, EPOC, Fibrose
-- **Procèdències**: Spirometria, bronchoscopia, oxigenoteràpia
-- **Temps d'attesa**: 2-6 setmanes
+#### 2. Via Web/APP del SESPA
+- Entrar a `citas.msalud.madrid.org` o similar
+- Identificar-se amb Clave PIN, Certificat Digital o DNIe
+- Seleccionar hospital i especialitat
+- Triar data i hora disponibles
+- Confirmar sol·licitud
+- Rebren confirmació i número de cita
 
-#### 9. **Nefrologia**
-- **Què es fa**: Malalties renals, insufficient Rena, diàlisi
-- **Procèdències**: Diàlisi, bipsia renal, trasplant
-- **Temps d'attesa**: 4-12 setmanes
+#### 3. De Forma Presencial
+- Acudir a recepció del hospital
+- Sol·licitar formulari de sol·licitud de cita
+- Omplir amb dades personals i especialitat
+- Entregar al comptador de comes
+- Rebren confirmació amb data/hora
 
-#### 10. **Oncologia**
-- **Què es fa**: Càncer, tractament quimioteràpia, radioteràpia, seguiment
-- **Procèdències**: Bipsia, tomogràfies, pla tractament
-- **Temps d'attesa**: Variable, depèn del tipus i estád del càncer
+### 9_idiomes sostenutes
 
-## Procediments per Sol·licitar Comes
+La interfície del sistema completament en aquestes llengües:
 
-### Per Canal Telefònic
-1. **Cercar el número de hospital** (veu directori telefònic al final)
-2. **Indicar nom i DNI/NIE**
-3. **Specialitat mèdica necessària**
-4. **Data preferent (si la té)**
-5. **Confirmar dades de contacte**
-6. **Rebre número de cita per SMS/email**
+1. **Català** - Llengua d'origen i per defecte
+2. **Anglès** - Anglès
+3. **Alemany** - Alemany
+4. **Àrab** - Àrab
+5. **Valencià** - Valencian
+6. **Usquel** - Usquelana
+7. **Búlgares** - Búlgares
+8. **Andalus** - andalus
+9. **Bable** - Bable
 
-### Via Web/APP del SESPA
-1. **Entrar a**: `citas.msalud.madrid.org` o similar
-2. **Identificar-se** amb Clave PIN, Certificat Digital o DNIe
-3. **Seleccionar hospital** i especialitat
-4. **Triar data i hora disponibles**
-5. **Confirmar sol·licitud**
-6. **Rebre confirmació i número de cita**
+### Configuració per a Nouvell Hospital
 
-### De Forma Presencial
-1. **Acudir a** recepció del hospital
-2. **Sol·licitar formulari de sol·licitud de cita**
-3. **Omplir** amb dades personals i especialitat
-4. **Entregar** al comptador de comes
-5. **Rebre** confirmació amb data/hora
+Per afegir un nou hospital al sistema:
 
-## Directori Telefonic d'Hospitals de Madrid
+1. **Afegir URL** al fitxer de configuració LanguageResources
+2. **Configurar el mètode d'autentificació per defecte**
+3. **Incloure en** la llista de hospitals públics/privats
+4. **Tradueix a** les llengües desitjades
+5. **Provar** la sol·licitud de cita amb dades de prova
 
-### Hospitals Públics
+La estructura de configuració permet afegir nous hospitals sense modular el codifont principal, només recursos de llenguatge i configuració d'endpoints.
 
-| Hospital | Telefon | Especialitat Principal |
-|----------|---------|----------------------|
-| **Hospital La Paz** | 91 350 80 00 | Mèdicina General, Urgències |
-| **Hospital Clínic San Carlos** | 91 330 05 00 | Traumatologia, Urgències |
-| **Hospital Gregorio Marañón** | 91 575 30 00 | Pediatria, Transplant |
-| **Hospital 12 d'Octubre** | 91 340 03 00 | Cirurgia General, Apparat Digestiu |
-| **Hospital La Princesa** | 91 562 20 00 | Geriatria, Rehabilitació |
-| **Hospital Ramón y Cajal** | 91 659 31 00 | Oftalmologia, Otorrinolaringologia |
-| **Hospital Puerta de Hierro** | 91 651 00 00 | Maternitat, Mèdicina Interna |
+### Actualitzacions Recents
 
-### Hospitals Privats i Semi-Privats
+- **Versió 1.0.0**: Versió inicial per 7 públics + 3 privats
+- **Versió actual**: Completitud compatible amb tot el paisatge hospitalari de Madrid
+- **Actualitzacions pròximes**: Integració de més hospitals i millora de la interfície multilingüe
 
-| Hospital | Telefon | Característiques |
-|----------|---------|------------------|
-| **Hospital Quirón Madrid** | 91 432 00 00 | Privat, habitacions individuals |
-| **Hospital Universitario HM Montepríncipe** | 91 487 00 00 | Universitat, docència i recerca |
-| **Clínica Universitària (HM)** | 91 350 80 80 | Alta complexitat, tecnologia avançada |
+### Requeriments del Sistem
 
-### Serveis d'Urgència i Emergència
+- .NET 10.0 Runtime
+- Connexió a internet per a accedir a sistemes de proves
+- Una de les 5-ren berozki
+- Connexió a internet per a accedir a sistemes de proves
+- Connexió a internet per a accedir a sistemes de proves
 
-| Servei | Telefon | Horari |
-|--------|---------|--------|
-| **Emergències Mèdiques (SAMUR)** | 112 | 24 hores |
-| **Salamanca 24h** | 91 387 20 00 | 24 hores |
-| **Toxicologia** | 91 562 04 20 | D-V 8:00-20:00 |
-| **Atenció Primària** | 91 562 00 00 | Segons àrea sanitària |
+### Requeriments del Sistem
 
-## Consells Pràctics per Sol·licitar Comes
+- .NET 10.0 Runtime
+- Connexió a internet per a accedir a sistemes de proves
+- Una de les 5-ren berozki
 
-1. **Tendreu llisto** DNI/NIE i dades personals
-2. **Coneixre** l'especialitat mèdica necessària exactament
-3. **Revisar** leshores de consulta (mornings/tardes varen per hospital)
-4. **Sol·licitar** amb al menys 2-3 setmanes d'antelació per comes no urgents
-5. **Utilitzar** la web/APP del SESPA per evitar trucs telefònics
-6. **Confirmar** la cita 24-48 hores abans per telèfon
-7. **Arribar** 15 minuts abans de l'hora concertada
-8. **Treure** documentació mèdica prèvia i llista de fármacs
+### Requeriments del Sistem
 
-## Horaris de Consulta Mèdica
-
-- **Mornings**: Generalment 09:00-14:00 (puig variar per hospital)
-- **Afternoons**: Algunhs hospitals tenen consulta 16:00-20:00 (més limitat)
-- **Urgències**: 24 hores els 365 dies de l'any
-- **Fin de setmana**: Serveis d'urgència mantenint horaris reduïts
-
-## Requisits per a Diversos Tipos de Comes
-
-### Comes Pàbliques (SAS/SESPA)
-- **DNI/NIE obligatori**
-- **Clau PIN** o **Certificat Digital** per online
-- **Residència a Madrid** recomanat per prioritat
-
-### Comes Privades (Quirón, HM, etc.)
-- **Empadronament** no obligatori
-- **Seguretat mèdica** o pagament directe
-- **Identificació** sufficient (DNI/passaport)
-
-### Semi-Privats (Mix)
-- **Combínació** de requisits públics i privats
-- **Autorització prèvia** si té segur tancat
-
-## Contacte per a Diversos Serveis
-
-### Informació General
-- **Atenció a l'usuari SAS**: 900 111 018
-- **Informació hospitalària**: Cada hospital té el seu número específic
-- **Serveis d'urgència**: 112 (Emergències) / 91 387 20 00 (24h)
-
-### Delegacions Territorials
-- **Consejería de Sanidad**: 91 544 80 00
-- **Atenció a l'Ciutadant**: disponible en totes les delegacions
+- .NET 10.0 Runtime
+- Connexió a internet per a accedir a sistemes de proves
+- Una de les 5-ren berozki
 
 ---
 *Darrera actualització: desembre 2026 | Informació subjecta a canvis. Verificar sempre amb l'hospital corresponent.*

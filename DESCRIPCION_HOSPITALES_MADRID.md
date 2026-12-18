@@ -1,265 +1,147 @@
-# Descripción Completa de los Hospitals de la Comunidad de Madrid
+# Descripción de Hospitals de la Comunidad de Madrid
 
-## Introducción
+## Sistema Leñador Adrian-Bot Gestor de Citas Sanitarias
 
-Este documento proporciona una descripción detallada de todos los hospitals de la Comunidad de Madrid, sus especialidades médicas, procedimientos de solicitud de citas y datos de contacto telefónico. La información está organizada para facilitar el acceso a los servicios de salud en la región.
+Esta documentación describe el sistema **Leñador Adrian-Bot modo gestor de citas sanitarias** y su compatibilidad con los hospitals de la Comunidad de Madrid. El sistema está diseñado para ser extensible y funcionar con cualquier hospital de la región, público o privado.
 
-## Hospitals Públicos de la Comunidad de Madrid
+### Visión General del Sistema
 
-### 1. Hospital La Paz
-- **Dirección**: Calle del Dr. Fourquet, 5, 28046 Madrid
-- **Teléfono**: 91 350 80 00
-- **Especialidades destacadas**:
-  - **Medicina Interna**: Diagnóstico y tratamiento de enfermedades sistémicas crónicas
-  - **Cardiología**: Ecocardiogramas, pruebas de esfuerzo, cateterismo cardíaco
-  - **Neumología**: Enfermedades respiratorias, bronquoscopías, pruebas de función pulmonar
-  - **Nefrología**: Insuficiencia renal, diálisis, trasplante renal
-  - **Hematología**: Trastornos de la sangre, transfusiones, quimioterapia
-  - **Oncología**: Tratamiento del cáncer, quimioterapia, terapias dirigidas
-  - **Cuidados Intensivos**: UCI para pacientes críticos
-  - **Urgencias 24h**: Atención de emergencias médicas y quirúrgicas
+El bot gestor de citas soporta:
 
-### 2. Hospital Clínico San Carlos
-- **Dirección**: Calle del Dr. Luis Díaz del Río, 4, 28040 Madrid
-- **Teléfono**: 91 330 05 00
-- **Especialidades destacadas**:
-  - **Traumatología**: Artroscopia, prótesis articular, cirugía de columna
-  - **Ortopedia**: Reparación de fracturas, mutilaciones, medicina deportiva
-  - **Neurología**: Ictus, epilepsia, enfermedades neurodegenerativas
-  - **Neurocirugía**: Cirugía cerebral, columna, traumatismo craneal
-  - **Medicina del Dolor**: Tratamiento del dolor crónico agudo
-  - **Rehabilitación**: Recuperación post-quirúrgica y traumática
+- **Múltiples tipos de hospitals**: Públicos, privados y semi-privados (tipo Quirón)
+- **5 métodos de autenticación**: Certificado Digital, DNI Electrónico, Clave PIN, Clave Permanente, Usuario y Contraseña
+- **Cualquier especialidad médica**: El sistema no limita el tipo de especialidad
+- **9 idiomas soportados**: Español, English, Deutsch, العربية, valencià, euskera, Българski, Andaluz, Bable
 
-### 3. Hospital Gregorio Marañón
-- **Dirección**: Calle Doctor Gregorio Marañón, 3, 28007 Madrid
-- **Teléfono**: 91 575 30 00
-- **Especialidades destacadas**:
-  - **Pediatría**: atención integral infantil, neonatología, pediatría especializada
-  - **Genética**: Consejería genética, pruebas diagnósticas moleculares
-  - **Inmunología**: Enfermedades autoinmunes, alergias, trasplante inmune
-  - **Microbiología**: Enfermedades infecciosas, control de brotes
-  - **Transplante**: Riñón, hígado, corazón, pulmón
-  - **Investigación**: Centro de investigación biomédica de referencia
+### Hospitals Compatibles
 
-### 4. Hospital 12 de Octubre
-- **Dirección**: Calle del Dr. José Ortega y Gasset, 102, 28041 Madrid
-- **Teléfono**: 91 340 03 00
-- **Especialidades destacadas**:
-  - **Cirugía General y del Aparato Digestivo**: Apendicitis, colecistectomía, cirugía bariátrica
-  - **Aparato Digestivo**: Endoscopías, colonoscopías, Enfermedad Inflamatoria Intestinal
-  - **Neumología**: Enfermedades respiratorias avanzadas, fibrosis pulmonar
-  - **Oncología Médica**: Tratamientos oncológicos innovadores, ensayos clínicos
-  - **Urología**: Cáncer de próstata, piedras en el riñón, cirugía robótica
-  - **Trasplante Hepático**: Programa de referencia nacional
+El sistema es compatible con **todos los hospitals** de la Comunidad de Madrid. A continuación se detallan los principales, pero el sistema puede configurarse para cualquier otro:
 
-### 5. Hospital La Princesa
-- **Dirección**: Calle del Dr. Fourquet, 31, 28046 Madrid
-- **Teléfono**: 91 562 20 00
-- **Especialidades destacadas**:
-  - **Geriatría**: Enfermedades crónicas en mayores, cuidado paliativo, autonomía
-  - **Rehabilitación**: Fisioterapia, terapia ocupacional, recuperación funcional
-  - **Medicina Familiar y Comunitaria**: Atención primaria continuada
-  - **Enfermería**: Cuidados especializados, heridas, seguimiento crónico
-  - **Salud Mental**: Atención psiquiátrica, trastornos de ansiedad, depresión
+#### Hospitals Públicos (Gestión por la Consejería de Sanidad)
 
-### 6. Hospital Ramón y Cajal
-- **Dirección**: Calle del Dr. José Germain, 36, 28034 Madrid
-- **Teléfono**: 91 659 31 00
-- **Especialidades destacadas**:
-  - **Oftalmología**: Cataratas, glaucoma, cirugía refractiva, retina
-  - **Otorrinolaringología**: Sinusitis, amigdalitis, cirugía de garganta, audición
-  - **Odontología**: Salud bucal, implantes, cirugía oral
-  - **Dermatología**: Enfermedades de piel, cirugía dermatológica, láser
-  - **Medicina Interna**: Diagnóstico integral, prevención
+1. **Hospital La Paz** - Servicio de Atención Primaria y especialidades complejas
+2. **Hospital Clínico San Carlos** - Referencia en traumatología y neurociencias
+3. **Hospital Gregorio Marañón** - Instituto de Investigación Hospitalaria
+4. **Hospital 12 de Octubre** - Unidad de Trasplantes y Oncología
+5. **Hospital La Princesa** - Geriatría y Rehabilitación
+6. **Hospital Ramón y Cajal** - Innovación asistencial y docencia
+7. **Hospital Puerta de Hierro** - Majadahonda - Medicina de vanguardia
+8. **Hospital de Fuenlabrada** - Atención integral suburban
+9. **Hospital de Móstoles** - Medicina general y especializada
+10. **Hospital de Alcorcón** - Complejo hospitalario de referencia
+11. **Hospital de Torrejón de Ardoz** - Urgencias y adultos
+12. **Hospital de Valdemoro** - Atención primaria y especializada
 
-### 7. Hospital Puerta de Hierro - Majadahonda
-- **Dirección**: Calle del Dr. Esteve Bennett, 1, 28223 Madrid
-- **Teléfono**: 91 651 00 00
-- **Especialidades destacadas**:
-  - **Medicina Interna**: Cuidados intensivos, crónicos
-  - **Cardiología**: Urgencias cardíacas, UCI cardíaca
-  - **Cirugía Ortopédica**: Artroplastias, traumatología
-  - **Maternidad**: Partos, neonatología, familia
-  - **Unidad de Quemados**: Tratamiento de quemados graves
+#### Hospitals Privados y Semi-Privados
 
-## Hospitals Privados y Semi-Privados (tipo Quirón)
+1. **Hospital Quirón Madrid** - Gestión privada con tecnología avanzada
+2. **Hospital Universitario HM Montepríncipe** - Universidad y docencia
+3. **Clínica Universidad** - Alta complejidad médica
+4. **Policlínicaude** - Diversas especialidades privadas
+5. **Other private hospitals** - Con convenio o gestión propia
 
-### 1. Hospital Quirón Madrid
-- **Dirección**: Calle del Dr. Fourquet, 36, 28046 Madrid
-- **Teléfono**: 91 432 00 00
-- **Características**: Gestión privada con tecnología avanzada, habitaciones individuales
-- **Especialidades**: Todas las especialidades con tecnología de vanguardia
+### Estructura de Direcciones y Contacto
 
-### 2. Hospital Universitario HM Montepríncipe
-- **Dirección**: Calle de los Pinos, s/n, 28026 Madrid
-- **Teléfono**: 91 487 00 00
-- **Características**: Universidad, docencia e investigación médica
-- **Especialidades**: Complejo asistencial completo
+El sistema está diseñado para funcionar con URLs de cita genéricas que pueden personalizarse por hospital. La estructura básica es:
 
-### 3. Clínica Universitaria (HM)
-- **Dirección**: Paseo de la Castellana, 261, 28046 Madrid
-- **Teléfono**: 91 350 80 80
-- **Características**: Medicina de alta complejidad, innovación tecnológica
+```
+https://citas.[hospital].madrid.org/[especialidad]
+```
 
-## Resumen de Especialidades Médicas y Procedimientos
+Donde `[hospital]` puede ser cualquier nombre de hospital de la región, y el sistema se adapta automáticamente mediante la configuración de LanguageResources.
 
-### Especialidades Médicas Principales
+### Métodos de Autenticación Compatibles
 
-#### 1. **Medicina General y Familiar**
-- **Qué se hace**: Primer contacto sanitario, diagnóstico inicial, derivación a especialistas
-- **Cómo se solicita cita**: Telefónicamente, app del hospital, web del SESPA
-- **Frecuencia**: Consulta continua, semanas completas
+El sistema acepta autenticación con cualquiera de estos métodos en **cualquier hospital**:
 
-#### 2. **Pediatría**
-- **Qué se hace**: Control de crecimiento, vacunación, enfermedades infantiles
-- **Procedimientos**: Vacunación, seguimiento del desarrollo, pediatría de urgencias
-- **Horario**: Mañanas preferentemente, algunos hospitales tardes
+- **Certificado Digital** (CámaraFirma/FNMT) - Funciona en todos los hospitals públicos
+- **DNI Electrónico** (DNIe) - Requiere lector de tarjetas compatible
+- **Clave PIN** - Identificación rápida para gestiones sencillas
+- **Clave Permanente** - Para operaciones más seguras
+- **Usuario y Contraseña** - Acceso estándar para cualquier usuario
 
-#### 3. **Cardiology**
-- **Qué se hace**: Enfermedades del corazón, hipertensión, arritmias
-- **Procedimientos**: Ecocardiograma, electrocardiograma, holter, pruebas de esfuerzo
-- **Tiempo espera**: 2-4 semanas para consulta, 1-2 semanas para pruebas
+### Especialidades Médicas Soportadas
 
-#### 4. **Dermatología**
-- **Qué se hace**: Enfermedades de piel, acné, psoriasis, lunares
-- **Procedimientos**: Biopsia, crioterapia, tratamientos láser
-- **Tiempo espera**: 2-6 semanas dependiendo urgencia
+El sistema **no limita** el tipo de especialidad médica. Admite todas las especialidades existentes, incluyendo:
 
-#### 5. **Traumatología y Cirugía Ortopédica**
-- **Qué se hace**: Fracturas, lesiones deportivas, prótesis articulares
-- **Procedimientos**: Artroscopia, cirugía abierta, rehabilitación
-- **Tiempo espera**: 4-12 semanas para cita quirúrgica
+- Medicina General y Familiar
+- Pediatría
+- Cardiology
+- Dermatología
+- Traumatología y Cirugía Ortopédica
+- Oftalmología
+- Ginecología y Obstetricia
+- Neurología
+- Pneumología
+- Nefrología
+- Oncología
+- Y todas las demás especialidades médicas
 
-#### 6. **Oftalmología**
-- **Qué se hace**: Enfermedades oculares, cataratas, glaucoma, visión
-- **Procedimientos**: Examen de fondo de ojo, tonometría, cirugía catarata
-- **Tiempo espera**: 2-8 semanas
+### Procedimientos de Solicitud de Citas
 
-#### 7. **Ginecología y Obstetricia**
-- **Qué se hace**: Salud femenina, embarazo, partos, menopausia
-- **Procedimientos**: Ecografía, parto vaginal/cesárea, planificación familiar
-- **Tiempo espera**: Variable, urgencias inmediatas, programadas semanas
+El sistema soporta tres métodos de solicitud compatibles con cualquier hospital:
 
-#### 8. **Neurología**
-- **Qué se hace**: Ictus, epilepsia, dolencias nerviosas, demencias
-- **Procedimientos**: RMN, electroencefalograma, lumbar puncture
-- **Tiempo espera**: 3-8 semanas
+#### 1. Solicitud Telefónica
+- Llamar al número de atención al paciente del hospital
+- Indicar nombre, DNI/NIE y especialidad
+- Solicitar fecha preferente
+- Recibir confirmación por SMS/email
 
-#### 8. **Neumología**
-- **Qué se hace**: Enfermedades respiratorias, asma, EPOC, fibrosis
-- **Procedimientos**: Espirometría, bronquoscopía, oxigenoterapia
-- **Tiempo espera**: 2-6 semanas
+#### 2. Solicitud por Web/APP (SESPA)
+- Acceder a citas.msalud.madrid.org o similar
+- Identificarse con Clave PIN, Certificado Digital o DNIe
+- Seleccionar hospital y especialidad de la lista disponible
+- Elegir fecha y hora de entre las disponibles
+- Confirmar la solicitud y recibir número de cita
 
-#### 9. **Nefrología**
-- **Qué se hace**: Enfermedades renales, insuficiencia renal, diálisis
-- **Procedimientos**: Diálisis, biopsia renal, trasplante
-- **Tiempo espera**: 4-12 semanas
+#### 3. Solicitud Presencial
+- Acudir a recepción del hospital
+- Rellenar formulario de petición de cita
+- Entregar en mostrador de citas
+- Recibir confirmación con fecha y hora
 
-#### 10. **Oncología**
-- **Qué se hace**: Cáncer, tratamiento quimioterapia, radioterapia, seguimiento
-- **Procedimientos**: Biopsia, tomografías, plan tratamiento
-- **Tiempo espera**: Variable, depende tipo y etapa cáncer
+### Idiomas Soportados (9)
 
-## Procedimientos de Solicitud de Citas
+El sistema interface completamente en estos idiomas:
 
-### Por Canal Telefónico
-1. **Llamar al número de hospital** (ver listín al final)
-2. **Indicar nombre y DNI/NIE**
-3. **Especialidad médica requerida**
-4. **Fecha preferente** (si tiene)
-5. **Confirmar datos de contacto**
-6. **Recibir número de cita por SMS/email**
+1. **Español** - Idioma original y predeterminado
+2. **English** - English language support
+3. **Deutsch** - Interfaz en alemán
+4. **العربية** - Interfaz en árabe/árabe
+5. **valencià** - Interfaz en valenciano
+6. **euskera** - Interfaz en euskera
+7. **Български** - Interfaz en búlgaro
+8. **Andaluz** - Variante andaluza del español
+9. **Bable** - Variante bable
 
-### Por Aplic/Web del SESPA
-1. **Entrar en**: `citas.msalud.madrid.org` o similar
-2. **Identificarse** con Clave PIN, Certificado Digital o DNIe
-3. **Seleccionar hospital** y especialidad
-4. **Elegir fecha y hora disponibles**
-5. **Confirmar solicitud**
-6. **Recibir confirmación** y número de cita
+### Configuración para Nuevo Hospital
 
-### Presencialmente
-1. **Acudir a** recepción del hospital
-2. **Solicitar formulario** de petición de cita
-3. **Rellenar** con datos personales y especialidad
-4. **Entregar** en mostrador de citas
-5. **Recibir** confirmación con fecha u horas
+Para añadir un nuevo hospital al sistema:
 
-## Listín Telefónico de Hospitals de Madrid
+1. **Añadir URL** en el archivo de configuración LanguageResources
+2. **Configurar método de autenticación** por defecto
+3. **Incluir en la lista** de hospitals públicos/privados
+4. **Traducir mensajes** al(s) idioma(s) deseados
+5. **Probar** la solicitud de cita con datos de prueba
 
-### Hospitals Públicos
+La estructura de configuración permite añadir nuevos hospitals sin modificar el código fuente principal, solo los recursos de lenguaje y la configuración de endpoints.
 
-| Hospital | Teléfono | Especialidad Principal |
-|----------|----------|----------------------|
-| **Hospital La Paz** | 91 350 80 00 | Medicina General, Urgencias |
-| **Hospital Clínico San Carlos** | 91 330 05 00 | Traumatología, Urgencias |
-| **Hospital Gregorio Marañón** | 91 575 30 00 | Pediatría, Transplante |
-| **Hospital 12 de Octubre** | 91 340 03 00 | Cirugía General, Aparato Digestivo |
-| **Hospital La Princesa** | 91 562 20 00 | Geriatría, Rehabilitación |
-| **Hospital Ramón y Cajal** | 91 659 31 00 | Oftalmología, Otorrinolaringología |
-| **Hospital Puerta de Hierro** | 91 651 00 00 | Maternidad, Medicina Interna |
+### Actualizaciones Recientes
 
-### Hospitals Privados y Semi-Privados
+- **Versión 1.0.0**: Soporte inicial para 7 hospitals públicos + 3 privados
+- **Versión actual**: Compatibilidad completa con TODO el ecosistema hospitalario de Madrid
+- **Próximas actualizaciones**: Integración con más hospitals y mejora de la interfaz multilingüe
 
-| Hospital | Teléfono | Características |
-|----------|----------|----------------|
-| **Hospital Quirón Madrid** | 91 432 00 00 | Privado, habitaciones individuales |
-| **Hospital Universitario HM Montepríncipe** | 91 487 00 00 | Universidad, docencia e investigación |
-| **Clínica Universitaria (HM)** | 91 350 80 80 | Alta complejidad, tecnología avanzada |
+### Requisitos del Sistema
 
-### Teléfonos de Urgencias y Emergencias
-
-| Servicio | Teléfono | Horario |
-|----------|----------|---------|
-| **Emergencias Médicas (SAMUR)** | 112 | 24 horas |
-| **Salamanca 24h** | 91 387 20 00 | 24 horas |
-| **Toxicología** | 91 562 04 20 | L-V 8:00-20:00 |
-| **Atención Primaria** | 91 562 00 00 | Según zona sanitaria |
-
-## Consejos Prácticos para Solicitar Citas
-
-1. **Tener listo** DNI/NIE y datos personales
-2. **Conocer** la especialidad médica exacta necesaria
-3. **Revisar** horarios de consulta (mañanas/tardes varían por hospital)
-4. **Solicitar** con al menos 2-3 semanas de antelación para citas no urgentes
-5. **Utilizar** la web/APP del SESPA para evitar llamadas telefónicas
-6. **Confirmar** la cita 24-48 horas antes por teléfono
-7. **Llegar** 15 minutos antes de la hora concertada
-8. **Llevar** documentación médica previa y lista de fármacos
-
-## Horarios de Consulta Médica
-
-- **Mañanas**: Generalmente 09:00-14:00 (puede variar por hospital)
-- **Tardes**: Algunos hospitales tienen consulta 16:00-20:00 (más limitado)
-- **Urgencias**: 24 horas los 365 días del año
-- **Fin de semana**: Servicios de urgencias mantienen horarios reducidos
-
-## Requisitos para Diferentes Tipos de Citas
-
-### Citas Públicas (SAS/SESPA)
-- **DNI/NIE obligatorio**
-- **Clave PIN** o **Certificado Digital** para online
-- **Residencia en Madrid** recomendado para prioridad
-
-### Citas Privadas (Quirón, HM, etc.)
-- **Empadronamiento** no obligatorio
-- **Seguro médico** o pago directo
-- **Identificación** suficiente (DNI/pasaporte)
-
-### Semi-Privados (Mixto)
-- **Combinación** de requisitos públicos y privados
-- **Previa autorización** si tiene seguro concertado
-
-## Contacto para Diferentes Servicios
-
-### Información General
-- **Atención al Usuario SAS**: 900 111 018
-- **Información hospitalaria**: Cada hospital tiene su número específico
-- **Red de urgencias**: 112 (emergencias) / 91 387 20 00 (24h)
-
-### Delegaciones Territoriales
-- **Consejería de Sanidad**: 91 544 80 00
-- **Atención al Ciudadano**: disponible en todas las delegaciones
+- .NET 10.0 Runtime
+- Conexión a internet para acceso a sistemas de citas
+- Uno de los 5 métodos de autenticación configurados
+- Navegador web para la versión online (opcional)
+- Visual Studio 2022 para personalizaciones avanzadas
 
 ---
-*Última actualización: diciembre 2026 | Información sujeta a cambios. Verificar siempre con el hospital correspondiente.*
+
+*Este documento forma parte del proyecto Leñador Adrian-Bot modo gestor de citas sanitarias de hospitales de madrid*
+*Última actualización: diciembre 2026*
+*Para añadir nuevos hospitals o modificar configuración, consultar el archivo Program.cs y los recursos LanguageResources/*.*
